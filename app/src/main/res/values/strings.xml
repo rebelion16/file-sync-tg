@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gallery Sync TG</string>
+    
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Backup Galeri ke Telegram</string>
+    <string name="onboarding_desc_1">Simpan foto &amp; video Anda dengan aman ke Telegram secara otomatis</string>
+    <string name="onboarding_title_2">Menggunakan Bot Telegram</string>
+    <string name="onboarding_desc_2">1. Buat bot via BotFather\n2. Masukkan token\n3. Pilih folder sync\n4. Selesai!</string>
+    <string name="onboarding_title_3">Data Anda Aman</string>
+    <string name="onboarding_desc_3">✓ Tidak ada server pihak ketiga\n✓ Direct ke Telegram Anda\n✓ Token tersimpan lokal</string>
+    <string name="btn_next">Selanjutnya</string>
+    <string name="btn_start">Mulai Sekarang</string>
+    <string name="btn_skip">Lewati</string>
+    
+    <!-- Bot Setup -->
+    <string name="setup_title">Setup Bot Token</string>
+    <string name="bot_token_label">Bot Token</string>
+    <string name="bot_token_hint">123456:ABC-DEFxxx…</string>
+    <string name="chat_id_label">Chat ID / Username</string>
+    <string name="chat_id_hint">@username atau -123456789</string>
+    <string name="btn_test_connection">Test Koneksi</string>
+    <string name="btn_continue">Lanjutkan</string>
+    <string name="btn_view_tutorial">Lihat Tutorial</string>
+    <string name="tutorial_step_1">1. Chat @BotFather di Telegram</string>
+    <string name="tutorial_step_2">2. Kirim /newbot</string>
+    <string name="tutorial_step_3">3. Copy token yang diberikan</string>
+    
+    <!-- Permissions -->
+    <string name="permissions_title">Izin Diperlukan</string>
+    <string name="permission_storage">Akses Penyimpanan</string>
+    <string name="permission_storage_desc">Membaca foto &amp; video</string>
+    <string name="permission_notification">Notifikasi</string>
+    <string name="permission_notification_desc">Status sync</string>
+    <string name="permission_background">Background Service</string>
+    <string name="permission_background_desc">Auto sync</string>
+    <string name="btn_grant_permissions">Berikan Semua Izin</string>
+    
+    <!-- Folder Selection -->
+    <string name="folder_selection_title">Pilih Folder</string>
+    <string name="folder_search_hint">Cari folder…</string>
+    <string name="btn_add_folder">Tambah Folder Lain</string>
+    <string name="btn_done">Selesai</string>
+    <string name="folders_selected">%d folder dipilih</string>
+    <string name="items_count">%d items</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Gallery Sync TG</string>
+    <string name="connected_to_bot">Terhubung ke Bot</string>
+    <string name="disconnected">Terputus</string>
+    <string name="statistics">Statistik</string>
+    <string name="total_synced">Total Synced</string>
+    <string name="pending">Pending</string>
+    <string name="size_uploaded">Size Uploaded</string>
+    <string name="failed">Failed</string>
+    <string name="btn_sync_now">Sync Sekarang</string>
+    <string name="folders">Folder</string>
+    <string name="auto_sync">Auto Sync</string>
+    <string name="history">Riwayat</string>
+    <string name="recent_activity">Aktivitas Terakhir</string>
+    <string name="btn_retry">Retry</string>
+    
+    <!-- Gallery Selection -->
+    <string name="select_media_title">Pilih Media</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_photos">Foto</string>
+    <string name="filter_videos">Video</string>
+    <string name="today">Hari Ini</string>
+    <string name="yesterday">Kemarin</string>
+    <string name="upload_items">Upload %d items (%s)</string>
+    
+    <!-- Upload Progress -->
+    <string name="uploading">Mengunggah…</string>
+    <string name="uploading_to_telegram">Mengunggah ke Telegram</string>
+    <string name="progress_files">Progress: %d / %d files</string>
+    <string name="estimated_time">Estimasi: %s tersisa</string>
+    <string name="btn_pause">Pause Upload</string>
+    <string name="btn_resume">Lanjutkan Upload</string>
+    <string name="upload_complete">Upload Selesai</string>
+    <string name="upload_failed">Upload Gagal</string>
+    
+    <!-- Sync History -->
+    <string name="history_title">Riwayat Sync</string>
+    <string name="filter_success">Sukses</string>
+    <string name="filter_failed">Gagal</string>
+    <string name="all_successful">Semua berhasil</string>
+    <string name="success_count">%d sukses, %d gagal</string>
+    
+    <!-- Auto Sync Settings -->
+    <string name="auto_sync_title">Pengaturan Auto Sync</string>
+    <string name="enable_auto_sync">Aktifkan Auto Sync</string>
+    <string name="schedule">Jadwal</string>
+    <string name="mode_every_new_photo">Setiap foto baru</string>
+    <string name="mode_interval">Interval waktu</string>
+    <string name="mode_daily">Jadwal harian</string>
+    <string name="interval">Interval</string>
+    <string name="connection">Koneksi</string>
+    <string name="wifi_only">Sync lewat WiFi saja</string>
+    <string name="mobile_data">Sync lewat data</string>
+    <string name="roaming">Roaming</string>
+    <string name="battery">Baterai</string>
+    <string name="skip_low_battery">Skip jika baterai dibawah</string>
+    <string name="watch_folders">Watch Folders</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Pengaturan</string>
+    <string name="telegram_bot">Telegram Bot</string>
+    <string name="chat_destination">Chat Tujuan</string>
+    <string name="upload_settings">Upload</string>
+    <string name="quality">Kualitas</string>
+    <string name="quality_original">Asli</string>
+    <string name="quality_compressed">Kompresi</string>
+    <string name="add_caption">Tambah Caption</string>
+    <string name="caption_format">Format Caption</string>
+    <string name="notifications">Notifikasi</string>
+    <string name="notify_upload_done">Notif Upload Selesai</string>
+    <string name="notify_upload_fail">Notif Upload Gagal</string>
+    <string name="silent_mode">Silent Mode</string>
+    <string name="appearance">Tampilan</string>
+    <string name="theme">Tema</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="data">Data</string>
+    <string name="clear_cache">Hapus Cache</string>
+    <string name="export_settings">Ekspor Pengaturan</string>
+    <string name="reset_app">Reset Aplikasi</string>
+    <string name="about">Tentang</string>
+    <string name="version">Versi %s</string>
+    <string name="privacy_policy">Kebijakan Privasi</string>
+    
+    <!-- Messages -->
+    <string name="connection_success">Koneksi berhasil!</string>
+    <string name="connection_failed">Koneksi gagal: %s</string>
+    <string name="invalid_token">Token tidak valid</string>
+    <string name="invalid_chat_id">Chat ID tidak valid</string>
+    <string name="no_internet">Tidak ada koneksi internet</string>
+    <string name="sync_started">Sync dimulai…</string>
+    <string name="sync_completed">Sync selesai! %d file berhasil</string>
+    <string name="sync_failed_partial">%d file gagal diupload</string>
+    
+    <!-- Notifications -->
+    <string name="notification_channel_sync">Sync Status</string>
+    <string name="notification_channel_sync_desc">Notifikasi status sinkronisasi</string>
+    <string name="notification_syncing">Mengsinkronkan %d file…</string>
+    <string name="notification_sync_complete">%d file berhasil diupload</string>
+    <string name="notification_sync_failed">%d file gagal</string>
+</resources>
